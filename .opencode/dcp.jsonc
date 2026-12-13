@@ -1,0 +1,59 @@
+﻿{
+  "$schema": "https://raw.githubusercontent.com/Opencode-DCP/opencode-dynamic-context-pruning/master/dcp.schema.json",
+  "enabled": true,
+  "autoUpdate": false,
+  "debug": false,
+  "pruneNotification": "detailed",
+  "pruneNotificationType": "toast",
+
+  "commands": {
+    "enabled": true
+  },
+
+  "manualMode": {
+    "enabled": true,
+    "automaticStrategies": false
+  },
+
+  "turnProtection": {
+    "enabled": true,
+    "turns": 4
+  },
+
+  "experimental": {
+    "allowSubAgents": false,
+    "customPrompts": false
+  },
+
+  "protectedFilePatterns": [
+    "**/AGENTS.md",
+    "**/PROJECT_CONTEXT.md",
+    "**/ARCHITECTURE.md",
+    "**/DECISIONS.md",
+    "**/TASKS.md",
+    "**/PROGRESS.md",
+    "**/ROADMAP.md",
+    "**/HISTORY.md",
+    "**/opencode.json",
+    "**/dcp.jsonc",
+    "**/.env*",
+    "**/*secrets*",
+    "**/*credentials*"
+  ],
+
+  "compress": {
+    "mode": "range",
+    "permission": "ask",
+    "showCompression": true,
+    "protectUserMessages": true
+  },
+
+  "strategies": {
+    "deduplication": {
+      "enabled": false
+    },
+    "purgeErrors": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# Секреты
+.env
+
+# Виртуальное окружение
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Тесты
+.pytest_cache/
+
+# Данные (SQLite и резервные копии)
+data/
+
+# Сборки
+*.egg-info/
+build/
+dist/
+
+# --- Добавлено при git init 2026-12-11 (существующие правила выше не изменялись) ---
+# Секреты: любые локальные env-файлы, кроме шаблона
+.env.*
+!.env.example
+# Кэши инструментов
+.ruff_cache/
+# Локальные SQLite-базы вне data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
